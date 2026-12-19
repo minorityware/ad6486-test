@@ -13,7 +13,7 @@
    0.4,
    0.2
   ],
-  "hitRadius": 0.215,
+  "hitRadius": 0.575,
   "intervalByLevel": [
    1.0,
    0.8,
@@ -22,7 +22,7 @@
    0.2
   ],
   "level": 1,
-  "maxBombs": 1,
+  "maxBombs": 4,
   "tempByLevel": [
    1.25,
    1.0,
@@ -30,7 +30,8 @@
    0.5,
    0.25
   ],
-  "tempMax": 5.0
+  "tempMax": 5.0,
+  "defaultIntervalFrames": 15
  },
  "enemies": [
   {
@@ -161,7 +162,7 @@
  "rom": {
   "blasterCursorAheadPx": 96.0,
   "blasterFlightFrames": 35,
-  "buildId": "AD6486 TEST 2026-1219a",
+  "buildId": "AD6486 TEST 2026-1219b",
   "debugMarkers": false,
   "difficultySel": 0,
   "startArea": 1,
@@ -457,8 +458,8 @@
   "spawnDistOffsetPx": 0.0,
   "useHeatSystem": false,
   "zapperBulletSpeedPxPerFrame": 6.0,
-  "zapperHoldIntervalFrames": 20,
-  "zapperMaxBullets": 3,
+  "zapperHoldIntervalFrames": 5,
+  "zapperMaxBullets": 8,
   "blasterCursorBlinkFrames": 4,
   "gameTitle": "AD6486",
   "gameSubtitle": "アトリビュート・オブ・デストラクション外伝",
@@ -503,7 +504,7 @@
    0.08
   ],
   "level": 1,
-  "maxBullets": 3,
+  "maxBullets": 8,
   "arcDurationSec": 0.22,
   "straightSpeed": 240.0,
   "maxStraightSpeed": 480.0
