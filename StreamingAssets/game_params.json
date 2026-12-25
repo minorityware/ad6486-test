@@ -153,8 +153,8 @@
   "minX": -5.1,
   "minY": -10.34,
   "moveSpeed": 4.88,
-  "respawnDelaySec": 3.0,
-  "respawnInvincibleSec": 2.0,
+  "respawnDelaySec": 1.2,
+  "respawnInvincibleSec": 2.5,
   "startLives": 2,
   "tapTimeSec": 0.11,
   "touchDragSensitivity": 1.0
@@ -162,7 +162,7 @@
  "rom": {
   "blasterCursorAheadPx": 96.0,
   "blasterFlightFrames": 35,
-  "buildId": "AD6486 TEST 2026-1220a",
+  "buildId": "AD6486 TEST 2026-1226a",
   "debugMarkers": false,
   "difficultySel": 0,
   "startArea": 1,
@@ -463,8 +463,17 @@
   "blasterCursorBlinkFrames": 4,
   "gameTitle": "AD6486",
   "gameSubtitle": "アトリビュート・オブ・デストラクション外伝",
-  "bossHp": 70,
-  "carrierIntervalSec": 26
+  "bossHp": 56,
+  "carrierIntervalSec": 18,
+  "bossHpPerArea": 9,
+  "bossScore": 8000,
+  "carrierFirstSec": 9,
+  "droneFirstSec": 2.2,
+  "missileFirstSec": 22,
+  "laserFirstSec": 34,
+  "snakeFirstSec": 14,
+  "snakeIntervalSec": 55,
+  "snakeDescendSpeed": 0.42
  },
  "score": {
   "displayCap": 9999999,
@@ -508,5 +517,16 @@
   "arcDurationSec": 0.22,
   "straightSpeed": 240.0,
   "maxStraightSpeed": 480.0
+ },
+ "release": {
+  "tutorialHintsEnabled": true,
+  "tutorialHintSec": 7,
+  "defaultSoundVolume": 0.85,
+  "rewardedContinuePerRun": 1,
+  "dummyAdSec": 3,
+  "interstitialDummyEnabled": true,
+  "interstitialMinAreasCleared": 2,
+  "interstitialCooldownSec": 180,
+  "interstitialFirstSession": false
  }
 }
